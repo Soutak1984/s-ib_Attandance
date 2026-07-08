@@ -1,0 +1,1207 @@
+2026-07-06 07:26:41 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_employee
+    [finger_id] => 1
+    [employee_id] => k0001
+    [name] => koushik
+    [department] => finance
+    [designation] => manager
+    [site_id] => FACTORY_SITE002
+)
+
+---
+2026-07-06 07:26:41 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_employee
+    [finger_id] => 2
+    [employee_id] => D100
+    [name] => deep
+    [department] => mechanical
+    [designation] => designer
+    [site_id] => FACTORY_SITE002
+)
+
+---
+2026-07-06 07:27:38 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => k0001
+    [site_id] => FACTORY_SITE002
+    [date] => 2026-07-06
+    [time] => 12:57:38
+)
+
+---
+2026-07-06 07:33:17 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_employee
+    [finger_id] => 1
+    [employee_id] => k0001
+    [name] => Koushik
+    [department] => finance
+    [designation] => manager
+    [site_id] => FACTORY_SITE002
+)
+
+---
+2026-07-06 07:34:04 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => k0001
+    [site_id] => FACTORY_SITE002
+    [date] => 2026-07-06
+    [time] => 13:04:04
+)
+
+---
+2026-07-06 07:39:02 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_employee
+    [finger_id] => 1
+    [employee_id] => x0101
+    [name] => SOUTAK
+    [department] => r&d
+    [designation] => ENGG
+    [site_id] => FACTORY_SITE002
+)
+
+---
+2026-07-06 07:39:05 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => x0101
+    [site_id] => FACTORY_SITE002
+    [date] => 2026-07-06
+    [time] => 13:09:04
+)
+
+---
+2026-07-06 07:39:48 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => x0101
+    [site_id] => FACTORY_SITE002
+    [date] => 2026-07-06
+    [time] => 13:09:47
+)
+
+---
+2026-07-06 07:41:10 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => x0101
+    [site_id] => FACTORY_SITE002
+    [date] => 2026-07-06
+    [time] => 13:11:09
+)
+
+---
+2026-07-06 07:43:17 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => x0101
+    [site_id] => FACTORY_SITE003
+    [date] => 2026-07-06
+    [time] => 13:13:17
+)
+
+---
+2026-07-06 07:44:21 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_employee
+    [finger_id] => 2
+    [employee_id] => S1010
+    [name] => bittu
+    [department] => finance
+    [designation] => manager
+    [site_id] => FACTORY_SITE003
+)
+
+---
+2026-07-06 07:44:41 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 2
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE003
+    [date] => 2026-07-06
+    [time] => 13:14:40
+)
+
+---
+2026-07-06 08:09:00 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => x0101
+    [site_id] => FACTORY_SITE004
+    [date] => 2026-07-06
+    [time] => 13:39:00
+)
+
+---
+2026-07-06 08:09:45 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 2
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE004
+    [date] => 2026-07-06
+    [time] => 13:39:45
+)
+
+---
+2026-07-06 08:21:06 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => x0101
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-06
+    [time] => 13:51:06
+)
+
+---
+2026-07-07 11:22:21 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_employee
+    [finger_id] => 1
+    [employee_id] => S1010
+    [name] => SOUTAK
+    [department] => r&d
+    [designation] => ENGG
+    [site_id] => FACTORY_SITE001
+)
+
+---
+2026-07-07 11:22:27 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:27
+)
+
+---
+2026-07-07 11:22:34 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:34
+)
+
+---
+2026-07-07 11:22:39 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:39
+)
+
+---
+2026-07-07 11:22:44 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:44
+)
+
+---
+2026-07-07 11:22:50 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:50
+)
+
+---
+2026-07-07 11:24:41 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:34
+)
+
+---
+2026-07-07 11:24:41 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:39
+)
+
+---
+2026-07-07 11:24:41 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:44
+)
+
+---
+2026-07-07 11:24:41 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:50
+)
+
+---
+2026-07-07 11:24:45 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:39
+)
+
+---
+2026-07-07 11:24:45 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:44
+)
+
+---
+2026-07-07 11:24:46 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:50
+)
+
+---
+2026-07-07 11:26:50 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:44
+)
+
+---
+2026-07-07 11:26:51 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 16:52:50
+)
+
+---
+2026-07-07 11:47:49 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_employee
+    [finger_id] => 1
+    [employee_id] => S1010
+    [name] => samiran
+    [department] => r&d
+    [designation] => ENGG
+    [site_id] => FACTORY_SITE001
+)
+
+---
+2026-07-07 11:48:15 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:15
+)
+
+---
+2026-07-07 11:48:28 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:28
+)
+
+---
+2026-07-07 11:48:35 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:35
+)
+
+---
+2026-07-07 11:48:41 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:40
+)
+
+---
+2026-07-07 11:48:45 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:45
+)
+
+---
+2026-07-07 11:48:53 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:52
+)
+
+---
+2026-07-07 11:48:57 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:57
+)
+
+---
+2026-07-07 11:49:02 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:19:02
+)
+
+---
+2026-07-07 11:49:09 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:19:08
+)
+
+---
+2026-07-07 11:50:42 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:20:42
+)
+
+---
+2026-07-07 11:51:11 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:28
+)
+
+---
+2026-07-07 11:51:12 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:35
+)
+
+---
+2026-07-07 11:51:12 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:40
+)
+
+---
+2026-07-07 11:51:12 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:45
+)
+
+---
+2026-07-07 11:51:13 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:52
+)
+
+---
+2026-07-07 11:51:13 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:57
+)
+
+---
+2026-07-07 11:51:13 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:19:08
+)
+
+---
+2026-07-07 11:51:19 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:35
+)
+
+---
+2026-07-07 11:51:19 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:40
+)
+
+---
+2026-07-07 11:51:19 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:45
+)
+
+---
+2026-07-07 11:51:19 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:52
+)
+
+---
+2026-07-07 11:51:20 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:57
+)
+
+---
+2026-07-07 11:51:20 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:19:08
+)
+
+---
+2026-07-07 11:56:12 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:40
+)
+
+---
+2026-07-07 11:56:12 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:45
+)
+
+---
+2026-07-07 11:56:12 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:52
+)
+
+---
+2026-07-07 11:56:12 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:57
+)
+
+---
+2026-07-07 11:56:13 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:19:08
+)
+
+---
+2026-07-07 11:56:20 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:45
+)
+
+---
+2026-07-07 11:56:21 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:52
+)
+
+---
+2026-07-07 11:56:21 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:57
+)
+
+---
+2026-07-07 11:56:21 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:19:08
+)
+
+---
+2026-07-07 12:01:11 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:52
+)
+
+---
+2026-07-07 12:01:12 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:57
+)
+
+---
+2026-07-07 12:01:12 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:19:08
+)
+
+---
+2026-07-07 12:01:22 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:18:57
+)
+
+---
+2026-07-07 12:01:22 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:19:08
+)
+
+---
+2026-07-07 12:06:11 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:19:08
+)
+
+---
+2026-07-07 12:20:26 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 17:50:26
+)
+
+---
+2026-07-07 12:30:09 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-07
+    [time] => 18:00:08
+)
+
+---
+2026-07-08 04:03:31 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-08
+    [time] => 09:33:30
+)
+
+---
+2026-07-08 04:40:18 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-08
+    [time] => 10:10:15
+)
+
+---
+2026-07-08 06:07:47 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-08
+    [time] => 11:37:47
+)
+
+---
+2026-07-08 06:18:44 - POST /sib_attandance/get.php
+GET: Array
+(
+)
+
+POST: Array
+(
+    [action] => upload_attendance
+    [finger_id] => 1
+    [employee_id] => S1010
+    [site_id] => FACTORY_SITE001
+    [date] => 2026-07-08
+    [time] => 11:48:43
+)
+
+---
